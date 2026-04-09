@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Certificación - Hoja de Vida</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/forms.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Formato Único de Hoja de Vida</h1>
+      <span class="subtitulo">Persona Natural — Leyes 190/1995, 489 y 443/1998</span>
+    </div>
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="datos-personales.html">1. Datos Personales</a>
+    <a href="formacion-academica.html">2. Formación Académica</a>
+    <a href="experiencia-laboral.html">3. Experiencia Laboral</a>
+    <a href="tiempo-experiencia.html">4. Tiempo Experiencia</a>
+    <a href="certificacion.html" class="activo">5. Certificación</a>
+    <a href="consulta-estado.html">Consultar Estado</a>
+  </nav>
+
+  <main>
+    <!-- Resumen completo -->
+    <section>
+      <h2>5. Certificación y Firma</h2>
+      <h3>Resumen Completo de la Hoja de Vida</h3>
+      <div id="resumenCompleto" style="font-size:0.9rem;"></div>
+    </section>
+
+    <!-- Declaraciones -->
+    <section>
+      <h3>Declaraciones</h3>
+
+      <div class="form-check">
+        <input type="checkbox" id="chkInhabilidad">
+        <label for="chkInhabilidad">
+          MANIFIESTO BAJO LA GRAVEDAD DEL JURAMENTO QUE <strong>NO</strong> ME ENCUENTRO DENTRO DE LAS CAUSALES DE INHABILIDAD E INCOMPATIBILIDAD DEL ORDEN CONSTITUCIONAL O LEGAL, PARA EJERCER CARGOS O EMPLEOS PÚBLICOS O PARA CELEBRAR CONTRATOS DE PRESTACIÓN DE SERVICIOS CON LA ADMINISTRACIÓN PÚBLICA.
+        </label>
+      </div>
+
+      <div class="form-check">
+        <input type="checkbox" id="chkVeracidad">
+        <label for="chkVeracidad">
+          PARA TODOS LOS EFECTOS LEGALES, CERTIFICO QUE LOS DATOS POR MI ANOTADOS EN EL PRESENTE FORMATO ÚNICO DE HOJA DE VIDA, SON VERACES. (Artículo 5° de la Ley 190/95)
+        </label>
+      </div>
+
+      <hr class="separador">
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="nombreFirma">Nombre del Servidor Público o Contratista</label>
+          <input type="text" id="nombreFirma" readonly style="background:#f0f2f5;">
+        </div>
+        <div class="form-group">
+          <label for="fechaFirma">Fecha</label>
+          <input type="date" id="fechaFirma">
+        </div>
+      </div>
+    </section>
+
+    <div class="botones-nav">
+      <a href="tiempo-experiencia.html" class="btn btn-secondary">← Anterior</a>
+      <div>
+        <button class="btn btn-success" onclick="enviarHojaDeVida()" style="font-size:1.05rem; padding:12px 30px;">
+          ✓ Enviar Hoja de Vida
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Formato Único Hoja de Vida — Desarrollo Web 2026-1 — Parcial II</p>
+  </footer>
+
+  <script src="js/datos-precargados.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/validaciones.js"></script>
+  <script src="js/certificacion.js"></script>
+</body>
+</html>

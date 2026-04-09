@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Administrador - Hoja de Vida</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/forms.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Formato Único de Hoja de Vida</h1>
+      <span class="subtitulo">Panel de Administración</span>
+    </div>
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="admin.html" class="activo">Panel Administrador</a>
+  </nav>
+
+  <main>
+    <!-- Listado -->
+    <section id="seccionListado">
+      <h2>Hojas de Vida Registradas</h2>
+
+      <div class="filtro-container">
+        <label for="filtroEstado">Filtrar por estado:</label>
+        <select id="filtroEstado" onchange="filtrar()">
+          <option value="Todas">Todas</option>
+          <option value="Diligenciada">Diligenciada</option>
+          <option value="Aceptada">Aceptada</option>
+          <option value="Rechazada">Rechazada</option>
+        </select>
+        <span id="contadorResultados" style="color:#666; font-size:0.88rem;"></span>
+      </div>
+
+      <table class="tabla-hv">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nombre Completo</th>
+            <th>Documento</th>
+            <th>Email</th>
+            <th>Estado</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tablaBody"></tbody>
+      </table>
+    </section>
+
+    <!-- Detalle -->
+    <section id="seccionDetalle" class="detalle-hv">
+      <h2>Detalle de Hoja de Vida</h2>
+      <button class="btn btn-secondary btn-sm" onclick="volverListado()" style="margin-bottom:16px;">← Volver al listado</button>
+
+      <div id="detalleContenido"></div>
+
+      <div class="campo-estado">
+        <label for="selectEstado"><strong>Cambiar estado:</strong></label>
+        <select id="selectEstado">
+          <option value="Diligenciada">Diligenciada</option>
+          <option value="Aceptada">Aceptada</option>
+          <option value="Rechazada">Rechazada</option>
+        </select>
+        <button class="btn btn-primary btn-sm" onclick="guardarEstado()">Guardar Estado</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Formato Único Hoja de Vida — Desarrollo Web 2026-1 — Parcial II</p>
+  </footer>
+
+  <script src="js/datos-precargados.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/validaciones.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

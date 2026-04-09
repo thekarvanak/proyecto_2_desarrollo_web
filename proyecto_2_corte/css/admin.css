@@ -1,0 +1,86 @@
+/* ===== ESTILOS PANEL ADMIN ===== */
+.filtro-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filtro-container label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.filtro-container select {
+  padding: 8px 14px;
+  border: 1px solid #cdd3db;
+  border-radius: 5px;
+  font-size: 0.9rem;
+}
+
+/* TABLA */
+.tabla-hv {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.tabla-hv th {
+  background: #1a3a5c;
+  color: #fff;
+  padding: 12px 14px;
+  text-align: left;
+  font-weight: 600;
+}
+
+.tabla-hv td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #e8ecf1;
+}
+
+.tabla-hv tr:hover td {
+  background: #f0f6ff;
+}
+
+.tabla-hv .acciones {
+  display: flex;
+  gap: 6px;
+}
+
+/* DETALLE HV ADMIN */
+.detalle-hv {
+  display: none;
+}
+
+.detalle-hv.visible {
+  display: block;
+}
+
+.detalle-hv .seccion-detalle {
+  margin-bottom: 20px;
+}
+
+.detalle-hv .seccion-detalle h3 {
+  color: #1a3a5c;
+  font-size: 1rem;
+  margin-bottom: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #e8ecf1;
+}
+
+.campo-estado {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+  padding: 16px;
+  background: #f8f9fb;
+  border-radius: 6px;
+}
+
+.campo-estado select {
+  padding: 8px 14px;
+  border: 1px solid #cdd3db;
+  border-radius: 5px;
+}

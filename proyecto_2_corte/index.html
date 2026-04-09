@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hoja de Vida - Formato Único</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Formato Único de Hoja de Vida</h1>
+      <span class="subtitulo">Persona Natural — Leyes 190/1995, 489 y 443/1998</span>
+    </div>
+  </header>
+
+  <nav>
+    <a href="index.html" class="activo">Inicio</a>
+  </nav>
+
+  <main>
+    <section class="login-container">
+      <h2>Seleccione su rol para continuar</h2>
+      <div class="rol-cards">
+        <div class="rol-card" onclick="seleccionarRol('usuario')">
+          <h3>👤 Usuario</h3>
+          <p>Diligenciar hoja de vida y consultar estado</p>
+        </div>
+        <div class="rol-card" onclick="seleccionarRol('admin')">
+          <h3>🔧 Administrador</h3>
+          <p>Revisar hojas de vida y gestionar estados</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Formato Único Hoja de Vida — Desarrollo Web 2026-1 — Parcial II</p>
+  </footer>
+
+  <script src="js/storage.js"></script>
+  <script>
+    function seleccionarRol(rol) {
+      if (rol === 'usuario') {
+        window.location.href = 'datos-personales.html';
+      } else {
+        window.location.href = 'admin.html';
+      }
+    }
+  </script>
+</body>
+</html>

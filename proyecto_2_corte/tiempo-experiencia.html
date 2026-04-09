@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiempo de Experiencia - Hoja de Vida</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/forms.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Formato Único de Hoja de Vida</h1>
+      <span class="subtitulo">Persona Natural — Leyes 190/1995, 489 y 443/1998</span>
+    </div>
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="datos-personales.html">1. Datos Personales</a>
+    <a href="formacion-academica.html">2. Formación Académica</a>
+    <a href="experiencia-laboral.html">3. Experiencia Laboral</a>
+    <a href="tiempo-experiencia.html" class="activo">4. Tiempo Experiencia</a>
+    <a href="certificacion.html">5. Certificación</a>
+    <a href="consulta-estado.html">Consultar Estado</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>4. Tiempo Total de Experiencia</h2>
+      <p style="font-size:0.88rem; color:#666; margin-bottom:12px;">Indique el tiempo total de su experiencia laboral en número de años y meses.</p>
+
+      <div id="contenedorTiempos"></div>
+
+      <button type="button" class="btn-agregar" onclick="agregarTiempo()">+ Agregar ocupación</button>
+
+      <hr class="separador">
+
+      <div style="background:#e3f2fd; padding:16px; border-radius:6px; display:flex; align-items:center; gap:20px;">
+        <strong style="font-size:1.1rem; color:#1a3a5c;">Total Tiempo de Experiencia:</strong>
+        <span id="totalAnios" style="font-size:1.2rem; font-weight:700; color:#2c5f8a;">0</span> años
+        <span id="totalMeses" style="font-size:1.2rem; font-weight:700; color:#2c5f8a;">0</span> meses
+      </div>
+    </section>
+
+    <div id="previewContainer" class="preview-container">
+      <h3>Vista Previa — Tiempo de Experiencia</h3>
+      <div id="previewContent"></div>
+    </div>
+
+    <div class="botones-nav">
+      <a href="experiencia-laboral.html" class="btn btn-secondary">← Anterior</a>
+      <div>
+        <button class="btn btn-primary" onclick="visualizar()">Visualizar</button>
+        <button class="btn btn-success" onclick="siguiente()">Siguiente →</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Formato Único Hoja de Vida — Desarrollo Web 2026-1 — Parcial II</p>
+  </footer>
+
+  <script src="js/datos-precargados.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/validaciones.js"></script>
+  <script src="js/tiempo-experiencia.js"></script>
+</body>
+</html>

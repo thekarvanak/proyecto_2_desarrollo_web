@@ -1,0 +1,217 @@
+/* ===== ESTILOS DE FORMULARIOS ===== */
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  font-size: 0.88rem;
+  color: #444;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1px solid #cdd3db;
+  border-radius: 5px;
+  font-size: 0.92rem;
+  transition: border-color 0.2s;
+  background: #fff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #2c5f8a;
+  box-shadow: 0 0 0 2px rgba(44,95,138,0.12);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-row-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+.form-row-4 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+/* CAMPO CON ERROR */
+.campo-error {
+  border-color: #c62828 !important;
+  background: #fff5f5 !important;
+}
+
+.error-msg {
+  color: #c62828;
+  font-size: 0.78rem;
+  margin-top: 3px;
+  display: block;
+}
+
+.grados-grid.campo-error {
+  border: 2px solid #c62828;
+  border-radius: 6px;
+  padding: 8px;
+  background: #fff5f5;
+}
+
+.form-group-inline.campo-error {
+  border: 2px solid #c62828;
+  border-radius: 6px;
+  padding: 8px;
+  background: #fff5f5;
+}
+
+/* RADIO & CHECKBOX */
+.form-group-inline {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.form-group-inline label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.form-group-inline input[type="radio"],
+.form-group-inline input[type="checkbox"] {
+  width: auto;
+}
+
+/* CHECKBOX SIMPLE */
+.form-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.form-check input[type="checkbox"] {
+  width: auto;
+  margin-top: 3px;
+}
+
+.form-check label {
+  font-weight: 400;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+/* REGISTROS DINÁMICOS */
+.registro-dinamico {
+  border: 1px solid #d5dce6;
+  border-radius: 6px;
+  padding: 18px;
+  margin-bottom: 14px;
+  background: #fafbfc;
+  position: relative;
+}
+
+.registro-dinamico .registro-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.registro-dinamico .registro-header h4 {
+  font-size: 0.95rem;
+  color: #2c5f8a;
+  margin: 0;
+}
+
+.btn-agregar {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  background: #e3f2fd;
+  color: #1565c0;
+  border: 1px dashed #90caf9;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  transition: all 0.2s;
+  margin-top: 8px;
+}
+
+.btn-agregar:hover {
+  background: #bbdefb;
+  border-color: #42a5f5;
+}
+
+.btn-eliminar {
+  background: none;
+  border: none;
+  color: #c62828;
+  cursor: pointer;
+  font-size: 0.85rem;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.btn-eliminar:hover {
+  background: #fdecea;
+}
+
+/* GRADOS APROBADOS */
+.grados-grid {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+
+.grados-grid label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 10px;
+  border: 1px solid #cdd3db;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+.grados-grid label:hover {
+  border-color: #2c5f8a;
+  background: #f0f6ff;
+}
+
+.grados-grid input[type="radio"] {
+  width: auto;
+}
+
+.grados-grid input[type="radio"]:checked + span {
+  font-weight: 600;
+  color: #2c5f8a;
+}
+
+/* SEPARADOR */
+.separador {
+  border: none;
+  border-top: 1px solid #e8ecf1;
+  margin: 20px 0;
+}
